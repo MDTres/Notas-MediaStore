@@ -52,8 +52,6 @@ class LoginActivity : AppCompatActivity() {
                     }
                 }
             } catch (e: ApiException) {
-                // CAMBIO AQUÍ: Ahora el Toast te dirá el número de error exacto
-                // Probablemente verás un "10" o un "12500"
                 Toast.makeText(this, "Error código: ${e.statusCode}", Toast.LENGTH_LONG).show()
                 Log.e("GOOGLE_ERROR", "Error detallado: ${e.message}")
             }
