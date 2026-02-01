@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "219509318258",
+    "project_id": "notasmdtres",
+    "storage_bucket": "notasmdtres.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219509318258:android:686a897942ade5e14018eb",
+        "android_client_info": {
+          "package_name": "com.example.ejercicio01"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "219509318258-snkfn27ck5hqbq2etgn6ku4j7jln8tgb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ejercicio01",
+            "certificate_hash": "950206053c2ad556f50b495daabd962f58c343fb"
+          }
+        },
+        {
+          "client_id": "219509318258-adh6rm6m1te67nvkdgsts5g273324hij.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMGpYKQmXGIfZWeZrw6w883rG_ZcUW5CU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "219509318258-adh6rm6m1te67nvkdgsts5g273324hij.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
